@@ -1,0 +1,49 @@
+@font-face{font-family:"Anek Latin";src:url(fonts/anek-latin.woff2) format("woff2");font-weight:100 800;font-stretch:75% 125%;font-display:swap}
+@font-face{font-family:"Anek Devanagari";src:url(fonts/anek-devanagari.woff2) format("woff2");font-weight:100 800;font-display:swap;unicode-range:U+0900-097F,U+200C-200D}
+:root{--text:#f4f1ff;--soft:#c9cdec;--lamp:#ffd9a0;--pad:clamp(20px,4vw,60px)}
+*{box-sizing:border-box;margin:0}
+html{background:#070d24;-webkit-text-size-adjust:100%}
+body{color:var(--text);font:400 18px/1.5 "Anek Latin","Anek Devanagari",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+canvas{position:fixed;inset:0;width:100%;height:100vh;height:100lvh}
+a,button{color:inherit;font:inherit}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:4px;border-radius:3px}
+.top{position:fixed;z-index:3;inset:0 0 auto;padding:16px var(--pad);display:flex;justify-content:space-between;align-items:center}
+.top a{padding:10px 0;text-decoration-thickness:1px;text-underline-offset:.25em}
+#play{background:rgba(7,13,36,.45);border:1px solid rgba(244,241,255,.35);border-radius:6px;padding:9px 16px 7px;cursor:pointer}
+#play:hover{border-color:var(--lamp);color:var(--lamp)}
+main{position:relative;z-index:1}
+.intro{min-height:100svh;padding:clamp(100px,17vh,190px) var(--pad) 0}
+h1{font-weight:700;font-stretch:75%;font-size:clamp(64px,13.4vw,220px);line-height:.82;letter-spacing:-.025em;max-width:8.2em}
+.intro p{max-width:34ch;margin-top:26px;font-size:clamp(19px,1.6vw,24px);line-height:1.4}
+.chapters{list-style:none;padding:0 var(--pad);display:grid;gap:30vh}
+.chapters li{max-width:23rem}
+.chapters h2{font-weight:600;font-size:22px;line-height:1.2;color:var(--lamp)}
+.chapters h2 span{display:block;font-family:"Anek Devanagari";font-weight:700;font-size:clamp(46px,5.2vw,84px);line-height:1.25;color:var(--text)}
+.chapters p{margin-top:8px;color:var(--soft)}
+.dawn{min-height:100svh;padding:22vh var(--pad) 30vh}
+.dawn h2{font-weight:700;font-stretch:75%;font-size:clamp(48px,8vw,130px);line-height:.88;letter-spacing:-.02em}
+.dawn p{max-width:46ch;margin-top:22px}
+/* with JS: the page becomes a night-long track and chapters surface at their transit */
+.run #night{height:1000vh}
+.run .chapters{position:static;display:block}
+.run .chapters li{position:fixed;left:var(--pad);bottom:168px;opacity:0;visibility:hidden}
+.run .dawn{position:fixed;inset:0;min-height:0;padding-top:18vh;opacity:0;visibility:hidden}
+.clock{position:fixed;z-index:2;left:var(--pad);bottom:26px;display:flex;align-items:baseline;gap:18px;line-height:1}
+.clock b{font-weight:300;font-stretch:125%;font-size:clamp(56px,7vw,104px);line-height:.8;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.clock span{color:var(--soft)}
+.rail{position:fixed;z-index:3;right:var(--pad);top:18vh;bottom:18vh;width:120px}
+.rail::before{content:"";position:absolute;right:5px;top:0;bottom:0;width:1px;background:rgba(244,241,255,.3)}
+.rail button{position:absolute;right:0;translate:0 -50%;background:none;border:0;padding:6px 20px 4px 8px;cursor:pointer;font-size:14px;line-height:1.2;color:var(--soft);white-space:nowrap}
+.rail button::after{content:"";position:absolute;right:3px;top:50%;width:5px;height:5px;margin-top:-2.5px;border-radius:50%;background:var(--soft)}
+.rail button:hover,.rail .on{color:var(--lamp)}
+.rail .on::after{background:var(--lamp)}
+.rail i{position:absolute;right:-1px;width:13px;height:1px;background:var(--lamp)}
+.tip{position:fixed;z-index:2;left:0;top:0;pointer-events:none;font-size:15px;color:var(--lamp);opacity:0;white-space:nowrap}
+@media(max-width:700px){
+  body{font-size:17px}
+  .rail{width:44px;top:24vh;bottom:34vh}.rail button{width:36px;height:24px;padding:0;font-size:0}
+  .run .chapters li{bottom:112px;right:var(--pad);max-width:none}
+  .chapters p{max-width:34ch}
+  .intro p,.dawn p{max-width:calc(100% - 44px)}
+}
+@media(max-height:560px){.run .chapters li{bottom:92px}.clock b{font-size:44px}}

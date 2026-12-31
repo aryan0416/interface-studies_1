@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One night over Hanle</title>
+<meta name="description" content="The real sky above Hanle, Ladakh, from dusk to dawn on 7 January 2027. Scroll to move through the hours.">
+<meta name="theme-color" content="#1b2c5c">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23101c42'/><path d='M16 5l2.4 8.6L27 16l-8.6 2.4L16 27l-2.4-8.6L5 16l8.6-2.4z' fill='%23ffd9a0'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky" role="img" aria-label="A chart of the southern sky that changes with the hour as you scroll"></canvas>
+<header class="top"><a href="../">All studies</a><button type="button" id="play" aria-pressed="false">Let the night run</button></header>
+
+<main id="night">
+  <section class="intro">
+    <h1>One night over Hanle</h1>
+    <p>Ladakh, 7 January 2027. No moon. Look south and scroll: fourteen hours of the real sky, dusk to dawn.</p>
+  </section>
+
+  <ol class="chapters">
+    <li data-ra="56.87"><h2><span lang="sa">कृत्तिका</span> Krittika</h2><p>The Pleiades. In Indian star lore these are the six mothers who raised Kartikeya. In the telescope they are a young cluster about 440 light-years away.</p></li>
+    <li data-ra="68.98"><h2><span lang="sa">रोहिणी</span> Rohini</h2><p>Aldebaran, an orange giant 65 light-years off. The name means the red one, and she is the Moon’s favourite of his twenty-seven wives.</p></li>
+    <li data-ra="88.79"><h2><span lang="sa">आर्द्रा</span> Ardra</h2><p>Betelgeuse, on Orion’s shoulder. The name means moist, for the storms of Rudra. It is a red supergiant near the end of its life.</p></li>
+    <li data-ra="116.33"><h2><span lang="sa">पुनर्वसु</span> Punarvasu</h2><p>Pollux, with Castor beside it. The name promises the return of good things. At 34 light-years, Pollux is the nearest giant star to the Sun.</p></li>
+    <li data-ra="152.09"><h2><span lang="sa">मघा</span> Magha</h2><p>Regulus, the heart of the lion, 79 light-years away. Magha means the mighty, and belongs to the ancestors.</p></li>
+    <li data-ra="177.26"><h2><span lang="sa">उत्तराफाल्गुनी</span> Uttara Phalguni</h2><p>Denebola, the lion’s tail, 36 light-years away. By now it is almost five and the cold is at its worst.</p></li>
+    <li data-ra="201.3"><h2><span lang="sa">चित्रा</span> Chitra</h2><p>Spica, the bright one. Indian astronomers fix the start of the zodiac at the point directly opposite this star.</p></li>
+  </ol>
+
+  <section class="dawn">
+    <h2>And then the Sun</h2>
+    <p>Everything here is calculated: 2,906 stars at their catalogue positions, turned to the hour for 32.78° N, 78.96° E. Planets are left out. Each star named here appears as it crosses due south.</p>
+    <p><a href="#night">Go back to dusk</a></p>
+  </section>
+</main>
+
+<p class="clock" aria-hidden="true"><b id="time">17:30</b><span id="phase">Sunset</span></p>
+<nav class="rail" aria-label="Jump to a star"></nav>
+<p class="tip" id="tip" aria-hidden="true"></p>
+<script src="data/sky.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
