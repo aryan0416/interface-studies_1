@@ -4,10 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Interface studies by Aryan Dahiya</title>
-<meta name="description" content="Four front-end studies by Aryan Dahiya: a record label, a night sky, a type specimen and a tea house. Plain HTML, CSS and JavaScript.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%230A0C0E' d='M0 0h32v8H0z'/><path fill='%231b2c5c' d='M0 8h32v8H0z'/><path fill='%23F6C5CF' d='M0 16h32v8H0z'/><path fill='%23e9b949' d='M0 24h32v8H0z'/></svg>">
+<meta name="description" content="Five front-end studies by Aryan Dahiya: a record label, a SaaS landing page, a night sky, a type specimen and a tea house. Plain HTML, CSS and JavaScript.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%230A0C0E' d='M0 0h32v8H0z'/><path fill='%23ffe17c' d='M0 8h32v3H0z'/><path fill='%231b2c5c' d='M0 11h32v5H0z'/><path fill='%23F6C5CF' d='M0 16h32v8H0z'/><path fill='%23e9b949' d='M0 24h32v8H0z'/></svg>">
 <style>
 @font-face{font-family:Syne;src:url(record-label/fonts/syne.woff2) format("woff2");font-weight:400 800}
+@font-face{font-family:"Schibsted Grotesk";src:url(saas-landing/fonts/schibsted-grotesk-800.woff2) format("woff2");font-weight:800}
 @font-face{font-family:"Anek Latin";src:url(observatory/fonts/anek-latin.woff2) format("woff2");font-weight:100 800;font-stretch:75% 125%}
 @font-face{font-family:Anybody;src:url(type-foundry/fonts/anybody.woff2) format("woff2");font-weight:100 900;font-stretch:50% 150%}
 @font-face{font-family:Brygada;src:url(tea-house/fonts/brygada.woff2) format("woff2");font-weight:400 700}
@@ -28,6 +29,7 @@ main:not(:hover):not(:focus-within) .study:first-child p,.study:hover p,.study:f
 main:not(:hover):not(:focus-within) .study:first-child img,.study:hover img,.study:focus-visible img{clip-path:inset(0)}
 .study:focus-visible{outline:4px solid var(--ink);outline-offset:-8px}
 .rec{--bg:#0A0C0E;--ink:#EDE7DC}.rec h2{font-size:clamp(31px,4.7vw,78px);font-family:Syne;font-weight:800;letter-spacing:-.03em}
+.saa{--bg:#ffe17c;--ink:#000}.saa h2{font-family:"Schibsted Grotesk";font-weight:800;letter-spacing:-.05em}
 .obs{--bg:#1b2c5c;--ink:#f4f1ff}.obs h2{font-weight:700;font-stretch:75%;letter-spacing:-.02em}
 .typ{--bg:#F6C5CF;--ink:#1B1EB5}.typ h2{font-family:Anybody;font-weight:850;font-variation-settings:"wdth" 118}
 .tea{--bg:#e9b949;--ink:#1c120b}.tea h2{font-family:Brygada;font-weight:500;letter-spacing:-.02em}
@@ -46,6 +48,7 @@ main:not(:hover):not(:focus-within) .study:first-child img,.study:hover img,.stu
 <header><h1>Interface studies by Aryan Dahiya</h1><a href="https://github.com/aryan0416/interface-studies_1">Source</a></header>
 <main>
   <a class="study rec" href="record-label/"><div><h2>Record label</h2><p>The page starts shut. Scroll and two panels part around the name. Then throw record sleeves off a stack.</p></div><img src="assets/record-label.webp" alt="" width="1440" height="900"></a>
+  <a class="study saa" href="saas-landing/"><div><h2>Hard edges</h2><p>A loud yellow product page with thick borders and flat shadows. The buttons sink when you press them.</p></div><img src="assets/saas-landing.webp" alt="" width="1440" height="900"></a>
   <a class="study obs" href="observatory/"><div><h2>One night over Hanle</h2><p>The real sky above Ladakh, dusk to dawn. Scrolling turns the hours and the constellations draw themselves.</p></div><img src="assets/observatory.webp" alt="" width="1440" height="900"></a>
   <a class="study typ" href="type-foundry/"><div><h2>Stretch</h2><p>A type specimen you can pull about. Widen one letter and the rest of the word makes room.</p></div><img src="assets/type-foundry.webp" alt="" width="1440" height="900"></a>
   <a class="study tea" href="tea-house/"><div><h2>The Long Steep</h2><p>A tea house that takes on the colour of the cup, calculated second by second as it brews.</p></div><img src="assets/tea-house.webp" alt="" width="1440" height="900"></a>

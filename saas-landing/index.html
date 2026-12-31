@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aryan Dahiya: one draft, every channel</title>
+<meta name="description" content="A Neo-Brutalist landing page for a content tool that turns one draft into posts, emails and pages.">
+<meta name="theme-color" content="#ffe17c">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><path d='M0 0h40v40H0z'/><path fill='%23ffe17c' d='M23 6 10 23h8l-2 11 14-18h-9z'/></svg>">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@800,700&amp;display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@500,700&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg style="display:none">
+  <symbol id="bolt" viewBox="0 0 24 24"><path d="M14 2 4 14h6l-1.500 8L20 9.500h-7z" fill="currentColor"/></symbol>
+  <symbol id="yes" viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500" fill="none" stroke="currentColor" stroke-width="3.500"/></symbol>
+  <symbol id="no" viewBox="0 0 24 24"><path d="m6.500 6.500 11 11m0-11-11 11" fill="none" stroke="currentColor" stroke-width="3.500"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="m12 2.500 2.900 6.100 6.600.9-4.800 4.600 1.200 6.700L12 17.600l-5.900 3.200 1.200-6.700L2.500 9.500l6.600-.9z" fill="#ffbc2e" stroke="#000" stroke-width="1.500" stroke-linejoin="round"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <a class="logo" href="#top"><span><svg><use href="#bolt"/></svg></span>Aryan Dahiya</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Main">
+    <a href="#why">Why</a><a href="#features">Features</a><a href="#how">How it works</a><a href="#who">Who it’s for</a><a href="../">All studies</a>
+  </nav>
+  <a class="btn dark sm" href="#start">Start free trial</a>
+</header>
+
+<main id="main">
+<section class="hero dots">
+  <div class="wrap">
+    <div class="pitch">
+      <p class="pill">NEW: AI Content Assistant 2.0</p>
+      <h1>Write once. Publish <span class="hollow">everywhere</span></h1>
+      <p class="lede">Bring one good draft. Get the newsletter, the posts and the landing page back in the same voice, ready to check and send.</p>
+      <div class="cta"><a class="btn dark lg" href="#start">Start free trial</a><a class="btn light" href="#how">See how it works</a></div>
+    </div>
+    <div class="browser" id="demo">
+      <div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="dash">
+        <div class="tile rev">
+          <div class="tile-top"><h2>Revenue from content</h2>
+            <div class="tabs" role="group" aria-label="Period"><button type="button" data-p="week" aria-pressed="true">Week</button><button type="button" data-p="month" aria-pressed="false">Month</button><button type="button" data-p="year" aria-pressed="false">Year</button></div></div>
+          <p class="num" id="sum" aria-live="polite"></p>
+          <div class="bars" id="bars" role="img"></div>
+        </div>
+        <div class="tile sage"><h3>Best channel</h3><p class="mid" id="chan"></p><p id="share"></p></div>
+        <div class="tile coal"><h3>In the queue</h3><ul id="queue"><li><button type="button" aria-pressed="false">Launch email</button></li><li><button type="button" aria-pressed="true">Thread, 6 posts</button></li><li><button type="button" aria-pressed="false">Pricing page</button></li></ul></div>
+        <p class="sample">Sample data. Switch the period or tick off the queue.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="marquee" aria-label="Placeholder brands: Acme, Globex, Initech, Umbra, Hooli, Soylent, Vandelay">
+  <div class="track" aria-hidden="true"></div>
+  <button type="button" id="pause" aria-pressed="false">Pause</button>
+</section>
+
+<section class="why white" id="why">
+  <div class="wrap">
+    <h2>One draft shouldn’t take five tabs</h2>
+    <div class="pair">
+      <div class="card-a"><h3>The usual week</h3>
+        <ul><li><svg><use href="#no"/></svg>The same idea rewritten for every channel</li><li><svg><use href="#no"/></svg>Feedback spread over email, chat and comments</li><li><svg><use href="#no"/></svg>A voice that changes with whoever is typing</li><li><svg><use href="#no"/></svg>Posting by hand at nine at night</li></ul></div>
+      <div class="card-b"><h3>With Aryan Dahiya</h3>
+        <ul><li><svg><use href="#yes"/></svg>One draft becomes every version you need</li><li><svg><use href="#yes"/></svg>Comments and approvals sit on the draft</li><li><svg><use href="#yes"/></svg>Your voice is learned from what you’ve published</li><li><svg><use href="#yes"/></svg>A queue that sends while you’re at dinner</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="features dots" id="features">
+  <div class="wrap">
+    <h2>Everything between the idea and the send button</h2>
+    <div class="grid3">
+      <article><span class="ico"><svg viewBox="0 0 32 32"><path d="M5 27h22M8 21 22 7l4 4-14 14H8z"/></svg></span><h3>Assistant</h3><p>Turns a rough draft into channel-ready versions, and shows you what it changed.</p></article>
+      <article><span class="ico"><svg viewBox="0 0 32 32"><path d="M6 13v6M11 8v16M16 4v24M21 9v14M26 13v6"/></svg></span><h3>Voice match</h3><p>Learns from pieces you choose, then flags lines that don’t sound like you.</p></article>
+      <article><span class="ico"><svg viewBox="0 0 32 32"><path d="M5 8h22v19H5zM5 14h22M11 4v7M21 4v7"/></svg></span><h3>Calendar</h3><p>Drag a piece to a new day and every channel moves with it.</p></article>
+      <article><span class="ico"><svg viewBox="0 0 32 32"><path d="M4 6h24v16H15l-7 6v-6H4zM10 14l4 4 8-8"/></svg></span><h3>Approvals</h3><p>One link for the reviewer. They approve or comment without making an account.</p></article>
+      <article><span class="ico"><svg viewBox="0 0 32 32"><path d="M5 5v22h22M10 22v-6M16 22V11M22 22V7"/></svg></span><h3>Results</h3><p>See which piece brought people in, traced back to the draft it came from.</p></article>
+      <article><span class="ico"><svg viewBox="0 0 32 32"><path d="M4 9h9l3 4h12v14H4zM4 9V5h9l3 4"/></svg></span><h3>Library</h3><p>Every version of every piece, searchable by what it says.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <h2>Three steps, one afternoon</h2>
+    <ol>
+      <li><b>1</b><h3>Drop in a draft</h3><p>Paste it, upload it or write it here. Rough is fine.</p></li>
+      <li><b>2</b><h3>Pick the channels</h3><p>Each version appears next to the original, with changes marked.</p></li>
+      <li><b>3</b><h3>Approve and queue</h3><p>Fix a line, get a yes, choose a time. It goes out on its own.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="who white" id="who">
+  <div class="wrap">
+    <h2>Built for people who hit publish</h2>
+    <div class="bento">
+      <article class="p1"><span class="pill">Founders</span><h3>You are the marketing team</h3><p>Turn one product update into a week of posts before your next meeting.</p></article>
+      <article class="p2"><span class="pill">Content teams</span><h3>Five writers, one voice</h3><p>Keep everyone on the same style and stop editing the same sentence twice.</p></article>
+      <article class="p3"><span class="pill">Agencies</span><h3>Ten clients, ten voices</h3><p>Give each client its own voice, calendar and approval link.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="say">
+  <div class="wrap">
+    <h2>What a good review would say</h2>
+    <p class="note">These are sample quotes written for this design. They aren’t from real customers.</p>
+    <div class="grid3">
+      <figure><p class="stars" role="img" aria-label="Sample rating, five stars"></p><blockquote>I wrote the launch note on Monday. By lunch it was an email, a thread and a page.</blockquote><figcaption>Sample quote, founder</figcaption></figure>
+      <figure><p class="stars" role="img" aria-label="Sample rating, five stars"></p><blockquote>It marks every change, so I trust it. I read the yellow bits and move on.</blockquote><figcaption>Sample quote, editor</figcaption></figure>
+      <figure><p class="stars" role="img" aria-label="Sample rating, five stars"></p><blockquote>My clients approve from their phones now. Nobody asks me for a login.</blockquote><figcaption>Sample quote, agency lead</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="final dots" id="start">
+  <div class="wrap">
+    <h2>Bring a draft. Leave with a week of posts.</h2>
+    <form id="trial" novalidate>
+      <label for="email">Work email</label>
+      <div><input id="email" type="email" autocomplete="email" placeholder="you@company.com" aria-describedby="msg"><button class="btn dark lg" type="submit">Start free trial</button></div>
+      <p id="msg" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><a class="logo" href="#top"><span><svg><use href="#bolt"/></svg></span>Aryan Dahiya</a><p>A design study. The product, numbers and quotes are samples.</p>
+      <div class="social">
+        <a href="https://github.com/aryan0416" aria-label="GitHub"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.200 19.500c.5.100.7-.2.7-.5v-1.800c-2.800.6-3.400-1.200-3.400-1.200-.4-1.200-1.100-1.500-1.100-1.500-.9-.6.1-.6.1-.6 1 .1 1.500 1 1.500 1 .9 1.500 2.400 1.100 2.900.8.1-.6.4-1.100.6-1.300-2.200-.3-4.600-1.100-4.600-5 0-1.100.4-2 1-2.700-.1-.2-.4-1.200.1-2.600 0 0 .8-.3 2.700 1a9.600 9.600 0 0 1 5 0c1.900-1.300 2.700-1 2.700-1 .5 1.400.2 2.400.1 2.600.6.7 1 1.600 1 2.700 0 3.900-2.300 4.700-4.600 5 .4.3.7.9.7 1.900V21c0 .3.200.6.700.5A10 10 0 0 0 12 2z"/></svg></a>
+        <a href="https://github.com/aryan0416/interface-studies_1" aria-label="Source code"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.500"/></svg></a>
+      </div></div>
+    <div><h3>Product</h3><a href="#features">Features</a><a href="#how">How it works</a><a href="#start">Free trial</a></div>
+    <div><h3>For</h3><a href="#who">Founders</a><a href="#who">Content teams</a><a href="#who">Agencies</a></div>
+    <div><h3>More</h3><a href="#why">Why it exists</a><a href="../">All studies</a><a href="#top">Back to top</a></div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
