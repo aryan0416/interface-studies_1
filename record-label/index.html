@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aryan Dahiya — Records</title>
+<meta name="description" content="Aryan Dahiya is an independent record label. Six releases, four artists, five dates in 2027.">
+<meta name="theme-color" content="#0A0C0E">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%230A0C0E'/><circle cx='16' cy='16' r='5' fill='%23E8913C'/></svg>">
+<link rel="preload" href="fonts/syne.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>
+  // Motion is opt-in: without JS, or with reduced motion on, the finished page is what renders.
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');
+</script>
+</head>
+<body>
+<a class="skip" href="#releases">Skip to releases</a>
+
+<header class="nav">
+  <a class="brand" href="#top">Aryan Dahiya<i>.</i></a>
+  <nav aria-label="Main">
+    <a href="#label">Label</a>
+    <a href="#releases">Releases</a>
+    <a href="#roster">Roster</a>
+  </nav>
+  <a class="pill" href="#dates">Dates</a>
+</header>
+
+<main id="top">
+  <section class="portal" aria-label="Aryan Dahiya">
+    <div class="stage">
+      <img class="photo" src="img/hero.webp" width="2400" height="1500" alt="A record turning under amber and teal light, the stylus resting in its groove" fetchpriority="high">
+      <div class="wash"></div>
+      <div class="veil"></div>
+      <div class="panel panel-l"></div>
+      <div class="panel panel-r"></div>
+      <span class="spark spark-a"></span>
+      <span class="spark spark-t"></span>
+      <h1 class="title" aria-label="Aryan Dahiya"><span aria-hidden="true">Aryan</span><span aria-hidden="true">Dahiya</span></h1>
+      <p class="corner tl">Independent record label</p>
+      <p class="corner tr">Est. 2024</p>
+      <p class="corner bl">ADR-001 to ADR-006</p>
+      <p class="corner br">Scroll to open</p>
+    </div>
+  </section>
+
+  <section class="fold" id="label">
+    <img class="disc" src="img/disc.webp" width="1000" height="1000" alt="" loading="lazy">
+    <div class="fold-in">
+      <p class="label rv">The label</p>
+      <p class="statement rv">We release music you have to <em>get up and turn over</em>.</p>
+      <p class="index rv"><span aria-hidden="true">06</span><small>Six records in the catalogue so far, by four artists.</small></p>
+    </div>
+  </section>
+
+  <section class="releases" id="releases">
+    <div class="rel-copy">
+      <h2 class="rv">Flip through the crate</h2>
+      <p class="lede rv">Every record we have put out since 2024, stacked the way you would find them in a shop. Take the top sleeve and throw it aside to see the next.</p>
+      <div class="btns rv">
+        <button class="btn solid" type="button" data-next>Next sleeve</button>
+        <button class="btn" type="button" data-prev>Previous</button>
+      </div>
+    </div>
+    <div class="rel-deck rv">
+      <div class="deck" tabindex="0" role="group" aria-roledescription="card deck" aria-label="Release sleeves. Use the left and right arrow keys to flip through." aria-describedby="hint">
+        <article class="card" data-name="ADR-006, Night Bus Grid by The Ferrymen"><img src="img/c5.webp" alt="" draggable="false"><div><h3>Night Bus Grid</h3><p>The Ferrymen</p></div><p class="meta"><b>ADR-006</b>2026</p></article>
+        <article class="card" data-name="ADR-005, Paper Weather by Mira Kessar"><img src="img/c4.webp" alt="" draggable="false"><div><h3>Paper Weather</h3><p>Mira Kessar</p></div><p class="meta"><b>ADR-005</b>2026</p></article>
+        <article class="card" data-name="ADR-004, Four Weights by Tarn"><img src="img/c3.webp" alt="" draggable="false"><div><h3>Four Weights</h3><p>Tarn</p></div><p class="meta"><b>ADR-004</b>2025</p></article>
+        <article class="card" data-name="ADR-003, Tidewater by Noor Vale"><img src="img/c2.webp" alt="" draggable="false"><div><h3>Tidewater</h3><p>Noor Vale</p></div><p class="meta"><b>ADR-003</b>2025</p></article>
+        <article class="card" data-name="ADR-002, Cut Stock by Mira Kessar"><img src="img/c1.webp" alt="" draggable="false"><div><h3>Cut Stock</h3><p>Mira Kessar</p></div><p class="meta"><b>ADR-002</b>2024</p></article>
+        <article class="card" data-name="ADR-001, Low Orbit by Tarn"><img src="img/c6.webp" alt="" draggable="false"><div><h3>Low Orbit</h3><p>Tarn</p></div><p class="meta"><b>ADR-001</b>2024</p></article>
+      </div>
+      <div class="under">
+        <p id="hint">Drag a sleeve<span class="keys">, or use the arrow keys</span></p>
+        <div class="dots" aria-hidden="true"></div>
+      </div>
+      <p class="sr" aria-live="polite" data-live></p>
+    </div>
+  </section>
+
+  <section class="roster" id="roster">
+    <h2 class="rv">Roster</h2>
+    <ul>
+      <li class="rv"><span class="label">Modular</span><strong>Tarn</strong><span class="count">2 releases</span></li>
+      <li class="rv"><span class="label">Prepared piano</span><strong>Mira Kessar</strong><span class="count">2 releases</span></li>
+      <li class="rv"><span class="label">Voice and tape</span><strong>Noor Vale</strong><span class="count">1 release</span></li>
+      <li class="rv"><span class="label">Live band</span><strong>The Ferrymen</strong><span class="count">1 release</span></li>
+    </ul>
+  </section>
+
+  <section class="dates" id="dates">
+    <h2 class="rv">Dates, 2027</h2>
+    <table class="rv">
+      <thead><tr><th scope="col">City</th><th scope="col">Artist</th><th scope="col">Room</th><th scope="col">Date</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Chandigarh</th><td>Tarn</td><td>The Long Room</td><td>13 February</td></tr>
+        <tr><th scope="row">Delhi</th><td>Tarn</td><td>Annexe Hall</td><td>20 February</td></tr>
+        <tr><th scope="row">Mumbai</th><td>Mira Kessar</td><td>Studio Eleven</td><td>6 March</td></tr>
+        <tr><th scope="row">Pune</th><td>Noor Vale</td><td>The Glasshouse</td><td>13 March</td></tr>
+        <tr><th scope="row">Bengaluru</th><td>The Ferrymen</td><td>Dock Two</td><td>3 April</td></tr>
+      </tbody>
+    </table>
+  </section>
+</main>
+
+<footer class="close">
+  <div class="close-top">
+    <div>
+      <h2 class="rv">Side B starts here</h2>
+      <p class="rv">Six records, four artists, five dates in 2027.</p>
+    </div>
+    <div class="btns rv">
+      <a class="btn solid" href="#releases">Back to the crate</a>
+      <a class="btn" href="#dates">See the dates</a>
+    </div>
+  </div>
+  <div class="strip"><span>© 2026 Aryan Dahiya</span><a href="../">All studies</a><a href="#top">Back to top</a></div>
+  <p class="giant" aria-hidden="true">Aryan Dahiya</p>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
