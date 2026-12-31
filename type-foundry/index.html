@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stretch: a specimen of Anybody</title>
+<meta name="description" content="An interactive type specimen. Drag any letter sideways to widen it, or up to make it heavier, and the line stays full.">
+<meta name="theme-color" content="#F6C5CF">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23F6C5CF'/><path d='M3 8h26v6H19v11h-6V14H3z' fill='%231B1EB5'/></svg>">
+<link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="head">
+  <p><b>Anybody</b> has two axes: width, 50 to 150, and weight, 100 to 900.</p>
+  <a href="../">All studies</a>
+</header>
+
+<main>
+  <h1 class="sr">Stretch, a specimen of the typeface Anybody</h1>
+  <section class="press" aria-label="Letter stretcher">
+    <div class="line" id="line"></div>
+    <div class="bench">
+      <p id="read">Drag a letter sideways to widen it, up to make it heavier. The rest of the word makes room.</p>
+      <form id="set"><label for="word">Set a word</label><input id="word" maxlength="9" value="Stretch" autocomplete="off" spellcheck="false"></form>
+      <div class="acts"><button type="button" id="mix">Shuffle</button><button type="button" id="reset">Even out</button><button type="button" id="copy">Copy HTML</button></div>
+    </div>
+  </section>
+
+  <section class="cuts" aria-labelledby="cuts-h">
+    <div class="cuts-copy">
+      <h2 id="cuts-h">Forty-five cuts from one file</h2>
+      <p>Wider to the right, heavier going down. Pick any one to set the line below it. The text is yours to edit.</p>
+    </div>
+    <div class="grid" id="grid" role="group" aria-label="Width and weight combinations"></div>
+    <p class="try" id="try" contenteditable="plaintext-only" role="textbox" aria-multiline="true" aria-label="Sample text" spellcheck="false">Wide loads keep left</p>
+    <p class="spec" id="spec" aria-live="polite"></p>
+  </section>
+
+  <section class="fall" aria-label="Sizes">
+    <p style="--s:9.6;--w:50;--g:900">Narrow enough for a spine</p>
+    <p style="--s:7;--w:75;--g:760">Tall signs on short buildings</p>
+    <p style="--s:4.3;--w:100;--g:600">Platform four, change here for the coast</p>
+    <p style="--s:2.7;--w:125;--g:460">Please keep the doors clear while the train is moving</p>
+    <p style="--s:1.6;--w:150;--g:320">Tickets bought on board cost the same as tickets bought at the station</p>
+  </section>
+
+  <section class="glyphs" aria-labelledby="gl-h">
+    <div class="big"><h2 id="gl-h">Look closer</h2><p id="one" aria-hidden="true">&amp;</p></div>
+    <div class="set" id="set-all" role="group" aria-label="Characters"></div>
+  </section>
+</main>
+
+<footer>
+  <p>Anybody was drawn by Tyler Finck at Etcetera Type Company and is free to use under the Open Font License. This specimen was designed and built by Aryan Dahiya.</p>
+  <p><a href="https://github.com/Etcetera-Type-Co/Anybody">Get the typeface</a></p>
+</footer>
+<div id="ruler" aria-hidden="true"></div>
+<script src="main.js"></script>
+</body>
+</html>
