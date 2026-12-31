@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Long Steep</title>
+<meta name="description" content="A tea house where the page takes on the colour of the cup. Choose a tea, steep it, and watch the colour deepen.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M6 5h20l-3 22H9z' fill='%23b4561c'/></svg>">
+<link rel="preload" href="fonts/brygada.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#top">The Long Steep</a>
+  <a href="#shelf">Shelf</a>
+  <a href="../">All studies</a>
+  <button type="button" id="open">Basket <span id="count">(0)</span></button>
+</header>
+
+<main id="top">
+  <section class="bar" aria-label="Steep a tea">
+    <div class="words">
+      <fieldset class="pick"><legend class="sr">Choose a tea</legend></fieldset>
+      <div class="note">
+        <h1 id="name">Darjeeling, first flush</h1>
+        <p id="taste" aria-live="polite"></p>
+      </div>
+      <div class="ctrl">
+        <div class="when"><output id="clock" for="t">1:30</output><p id="advice"></p></div>
+        <label class="sr" for="t">Steeping time</label>
+        <div class="track"><input type="range" id="t" min="0" max="360" step="1" value="90"><i id="best" aria-hidden="true"></i></div>
+        <div class="btns"><button type="button" class="go" id="go">Start the timer</button><button type="button" id="pour">Pour fresh water</button></div>
+      </div>
+    </div>
+    <div class="glass"><canvas id="tea" aria-hidden="true"></canvas><canvas id="leaf" role="img" aria-label="A glass of tea that darkens as it steeps"></canvas></div>
+  </section>
+
+  <section class="shelf" id="shelf">
+    <h2>On the shelf</h2>
+    <ul id="tins"></ul>
+  </section>
+
+  <section class="water">
+    <h2>The water matters more than the pot</h2>
+    <p>Green leaf scorches in boiling water and turns bitter, so let the kettle stand for a few minutes first. Black leaf wants it straight off the boil. Use about two grams for a small glass, keep the lid on while it steeps, and take the leaves out when the time is up. A second steep will be lighter and often better.</p>
+  </section>
+</main>
+<footer><p>The Long Steep is a design study by Aryan Dahiya. The colours are calculated from how each tea absorbs light as it brews.</p></footer>
+
+<dialog id="basket" aria-labelledby="bh">
+  <h2 id="bh">Basket</h2>
+  <ul id="items"></ul>
+  <p class="total" id="total"></p>
+  <p class="small" id="small">This is a design study, so the basket stops here. Nothing is for sale.</p>
+  <form method="dialog"><button class="go">Close basket</button></form>
+</dialog>
+<script src="main.js"></script>
+</body>
+</html>
